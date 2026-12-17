@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1280">
+  <title>이수체계도 | 학사안내 | 상명대학교 소프트웨어학과</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- 맨 위 유틸 메뉴 -->
+  <div class="top-bar">
+    <div class="inner">
+      <!-- 원래 사이트 구성에서 SITEMAP만 뺌 (사이트맵은 줄 세 개 아이콘으로 엶) -->
+      <ul class="top-links">
+        <li><a href="https://software.smu.ac.kr/ko/index.do" target="_blank" rel="noopener" title="상명대학교 바로가기">상명대학교</a></li>
+        <li><a href="https://software.smu.ac.kr/software/index.do" target="_blank" rel="noopener" title="로그인 (원래 학과 사이트에서)">LOGIN</a></li>
+        <li><a href="https://portal.smu.ac.kr/exsignon/sso/sso_index.jsp" target="_blank" rel="noopener" title="샘물포털시스템 새창열기">샘물포털시스템</a></li>
+      </ul>
+      <div class="lang">
+        <a href="roadmap.html" class="is-active" aria-current="true">KOR</a>
+        <a href="../en/index.html" lang="en">ENG</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 헤더: 첫 화면 위에 반투명하게 고정, 메뉴에 올리면 전체 하위 메뉴가 펼쳐짐 -->
+  <header class="header">
+    <div class="inner header-inner">
+      <h1 class="logo">
+        <a href="../index.html">
+          <img src="https://software.smu.ac.kr/_res/software/img/common/main_logo.png" alt="상명대학교">
+          <span class="logo-dept">소프트웨어학과</span>
+        </a>
+      </h1>
+      <nav class="gnb" aria-label="주 메뉴">
+        <ul class="gnb-list">
+          <li>
+            <a href="../intro/objective.html">학과안내</a>
+            <ul class="sub">
+              <li><a href="../intro/objective.html">교육목표</a></li>
+              <li><a href="../intro/greetings.html">학과장인사말</a></li>
+              <li><a href="../intro/history.html">학과연혁</a></li>
+              <li><a href="../intro/career.html">졸업 후 진로</a></li>
+              <li><a href="../intro/office.html">학과사무실안내</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="../faculty/faculty.html">교수소개</a>
+            <ul class="sub">
+              <li><a href="../faculty/faculty.html">교수소개</a></li>
+              <li><a href="../faculty/emeritus.html">명예교수소개</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="../lab/laboratory.html">연구실소개</a>
+            <ul class="sub">
+              <li><a href="../lab/laboratory.html">연구실소개</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="../academics/calendar.html">학사안내</a>
+            <ul class="sub">
+              <li><a href="../academics/calendar.html">학사일정</a></li>
+              <li><a href="../academics/roadmap.html">이수체계도</a></li>
+              <li><a href="../academics/courses.html">전공교과목</a></li>
+              <li><a href="../academics/cdr.html">SM-CDR</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="../community/notice.html">커뮤니티</a>
+            <ul class="sub">
+              <li><a href="../community/notice.html">공지사항</a></li>
+              <li><a href="../community/news.html">학과소식</a></li>
+              <li><a href="../community/jobs.html">취업/공모전/산학정보</a></li>
+              <li><a href="../community/smnotice.html">상명공지</a></li>
+              <li><a href="../community/photo.html">포토갤러리</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="../graduation/graduation.html">졸업작품전</a>
+            <ul class="sub">
+              <li><a href="../graduation/graduation.html">졸업작품전</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <!-- 전체 메뉴 (줄 세 개 아이콘): 사이트맵을 엶 -->
+      <a class="btn-allmenu" href="#sitemap" aria-label="전체 메뉴 열기"><span></span></a>
+    </div>
+    <div class="gnb-panel" aria-hidden="true"></div>
+  </header>
+
+  <!-- 사이트맵: 줄 세 개 아이콘이나 SITEMAP을 누르면 열림 (CSS :target) -->
+  <div class="sitemap" id="sitemap" role="dialog" aria-label="사이트맵">
+    <div class="inner">
+      <div class="sitemap-head">
+        <h2>SITEMAP</h2>
+        <a class="sitemap-close" href="#" aria-label="사이트맵 닫기"></a>
+      </div>
+      <ul class="sitemap-list">
+          <li>
+            <a href="../intro/objective.html">학과안내</a>
+            <ul class="sitemap-sub">
+              <li><a href="../intro/objective.html">교육목표</a></li>
+              <li><a href="../intro/greetings.html">학과장인사말</a></li>
+              <li><a href="../intro/history.html">학과연혁</a></li>
+              <li><a href="../intro/career.html">졸업 후 진로</a></li>
+              <li><a href="../intro/office.html">학과사무실안내</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="../faculty/faculty.html">교수소개</a>
+            <ul class="sitemap-sub">
+              <li><a href="../faculty/faculty.html">교수소개</a></li>
+              <li><a href="../faculty/emeritus.html">명예교수소개</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="../lab/laboratory.html">연구실소개</a>
+            <ul class="sitemap-sub">
+              <li><a href="../lab/laboratory.html">연구실소개</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="../academics/calendar.html">학사안내</a>
+            <ul class="sitemap-sub">
+              <li><a href="../academics/calendar.html">학사일정</a></li>
+              <li><a href="../academics/roadmap.html">이수체계도</a></li>
+              <li><a href="../academics/courses.html">전공교과목</a></li>
+              <li><a href="../academics/cdr.html">SM-CDR</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="../community/notice.html">커뮤니티</a>
+            <ul class="sitemap-sub">
+              <li><a href="../community/notice.html">공지사항</a></li>
+              <li><a href="../community/news.html">학과소식</a></li>
+              <li><a href="../community/jobs.html">취업/공모전/산학정보</a></li>
+              <li><a href="../community/smnotice.html">상명공지</a></li>
+              <li><a href="../community/photo.html">포토갤러리</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="../graduation/graduation.html">졸업작품전</a>
+            <ul class="sitemap-sub">
+              <li><a href="../graduation/graduation.html">졸업작품전</a></li>
+            </ul>
+          </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 뒤로 가기로 돌아왔을 때 펼친 메뉴·사이트맵이 열린 채로 남지 않게 -->
+  <script>
+    window.addEventListener('pageshow', function () {
+      if (document.activeElement && document.activeElement !== document.body) document.activeElement.blur();
+      if (location.hash === '#sitemap') { location.replace('#'); history.replaceState(null, '', location.pathname + location.search); }
+    });
+  </script>
+
+  <main>
+
+    <!-- 서브 페이지 윗부분: 메뉴 이름 + 지금 위치 -->
+    <section class="sub-visual">
+      <div class="inner">
+        <p class="sub-visual-title">학사안내</p>
+      </div>
+      <nav class="location" aria-label="현재 위치">
+        <div class="inner location-inner">
+          <a class="location-home" href="../index.html" aria-label="홈으로">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h5v-6h4v6h5V9.5"/></svg>
+          </a>
+          <div class="location-item">
+            <button type="button" class="location-btn">학사안내</button>
+            <ul class="location-menu">
+              <li><a href="../intro/objective.html">학과안내</a></li>
+              <li><a href="../faculty/faculty.html">교수소개</a></li>
+              <li><a href="../lab/laboratory.html">연구실소개</a></li>
+              <li><a href="../academics/calendar.html" class="is-current" aria-current="page">학사안내</a></li>
+              <li><a href="../community/notice.html">커뮤니티</a></li>
+              <li><a href="../graduation/graduation.html">졸업작품전</a></li>
+            </ul>
+          </div>
+          <div class="location-item">
+            <button type="button" class="location-btn">이수체계도</button>
+            <ul class="location-menu">
+              <li><a href="calendar.html">학사일정</a></li>
+              <li><a href="roadmap.html" class="is-current" aria-current="page">이수체계도</a></li>
+              <li><a href="courses.html">전공교과목</a></li>
+              <li><a href="cdr.html">SM-CDR</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </section>
+
+    <!-- 본문: 원래 사이트 내용 그대로 -->
+    <div class="sub-body">
+      <div class="inner">
+        <h1 class="sub-title">이수체계도</h1>
+
+        <div class="cal-head">
+          <p class="cal-year"><strong>2026학년도</strong> 전공교과 이수체계도</p>
+          <ul class="rm-legend">
+            <li><span class="rm-course k-sel">과목</span> 1전선</li>
+            <li><span class="rm-course k-adv">과목</span> 1전심</li>
+            <li><span class="rm-course k-sel is-multi">과목</span> 여러 모듈에 함께 속한 과목</li>
+          </ul>
+        </div>
+
+        <div class="rm-scroll">
+          <div class="rm-grid">
+            <div class="rm-corner">모듈</div><div class="rm-year" style="grid-column:2 / span 2">1학년</div><div class="rm-year" style="grid-column:4 / span 2">2학년</div><div class="rm-year" style="grid-column:6 / span 2">3학년</div><div class="rm-year" style="grid-column:8 / span 2">4학년</div>
+            <div class="rm-corner2"></div><div class="rm-sem">1학기</div><div class="rm-sem">2학기</div><div class="rm-sem">1학기</div><div class="rm-sem">2학기</div><div class="rm-sem">1학기</div><div class="rm-sem">2학기</div><div class="rm-sem">1학기</div><div class="rm-sem">2학기</div>
+            <div class="rm-band band-basic">기초 모듈</div>
+            <div class="rm-row band-basic"><div class="rm-mod">SW기초프로그래밍1</div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO2173-11">컴퓨터프로그래밍Ⅰ(PBL)</a><a class="rm-course k-sel" href="courses.html#c-HBJO2193-11">소프트웨어개론(SW)</a><a class="rm-course k-sel" href="courses.html#c-HBJO2230-11">컴퓨터프로그래밍실습I(PBL)</a></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div></div>
+            <div class="rm-row band-basic"><div class="rm-mod">SW인공지능기초</div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO2216-11">확률통계(Flip)</a></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-adv" href="courses.html#c-HBJO2239-22">선형대수학</a></div><div class="rm-cell"><a class="rm-course k-sel is-multi" href="courses.html#c-HBJO2236-31">인공지능(PBL)</a></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div></div>
+            <div class="rm-row band-basic"><div class="rm-mod">SW기초프로그래밍2</div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO2161-12">컴퓨터프로그래밍Ⅱ(PBL)</a><a class="rm-course k-sel" href="courses.html#c-HBJO2225-12">컴퓨터프로그래밍실습Ⅱ(PBL)</a><a class="rm-course k-sel" href="courses.html#c-HBJW0001-12">이산수학</a></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div></div>
+            <div class="rm-row band-basic"><div class="rm-mod">SW웹개발기초</div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJW0008-12">웹프로그래밍 및 AI에이전트 활용</a></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO2177-21">객체지향프로그래밍</a></div><div class="rm-cell"><a class="rm-course k-sel is-multi" href="courses.html#c-HBJO2184-22">데이터베이스</a></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div></div>
+            <div class="rm-row band-basic"><div class="rm-mod">임베디드프로그래밍</div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJW0012-21">리눅스프로그래밍(PBL)</a></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO2209-22">모바일프로그래밍</a></div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-adv" href="courses.html#c-HBJO2205-32">임베디드loT프로그래밍(PBL)</a></div><div class="rm-cell"></div><div class="rm-cell"></div></div>
+            <div class="rm-row band-basic"><div class="rm-mod">컴퓨터과학기초1</div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO2122-21">컴퓨터구조</a><a class="rm-course k-sel" href="courses.html#c-HBJO2226-21">데이터구조실습(PBL)</a><a class="rm-course k-sel" href="courses.html#c-HBJW0006-21">데이터구조(PBL)</a></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div></div>
+            <div class="rm-row band-basic"><div class="rm-mod">컴퓨터과학기초2</div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO2179-22">알고리즘(PBL)</a><a class="rm-course k-sel is-multi" href="courses.html#c-HBJO2184-22">데이터베이스</a><a class="rm-course k-sel" href="courses.html#c-HBJO2227-22">알고리즘실습(PBL)</a></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div></div>
+            <div class="rm-row band-basic"><div class="rm-mod">SW프로젝트기초</div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO2186-31">프로그래밍트레이닝(PBL)</a><a class="rm-course k-sel" href="courses.html#c-HBJO2223-31">소프트웨어공학(PBL)</a></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO2222-32">소프트웨어프로젝트(PBL)</a></div><div class="rm-cell"></div><div class="rm-cell"></div></div>
+            <div class="rm-row band-basic"><div class="rm-mod">SW영상처리</div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-adv" href="courses.html#c-HBJO2224-31">컴퓨터그래픽스(PBL)</a><a class="rm-course k-sel" href="courses.html#c-HBJW0021-31">인간-컴퓨터 상호작용(PBL)</a></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO0053-32">영상처리(PBL)</a></div><div class="rm-cell"></div><div class="rm-cell"></div></div>
+            <div class="rm-band band-adv">심화 모듈</div>
+            <div class="rm-row band-adv"><div class="rm-mod">컴퓨터과학심화</div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO2174-31">운영체제(PBL)</a><a class="rm-course k-sel" href="courses.html#c-HBJO2178-31">네트워크(PBL)</a><a class="rm-course k-sel is-multi" href="courses.html#c-HBJO2236-31">인공지능(PBL)</a></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div></div>
+            <div class="rm-row band-adv"><div class="rm-mod">SW데이터심화</div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-adv" href="courses.html#c-HBJO0052-32">웹서버프로그래밍(PBL)</a><a class="rm-course k-adv" href="courses.html#c-HBJO2219-32">데이터과학개론(PBL)</a><a class="rm-course k-adv" href="courses.html#c-HBJW0018-32">정보보호(PBL)</a></div><div class="rm-cell"></div><div class="rm-cell"></div></div>
+            <div class="rm-row band-adv"><div class="rm-mod">고성능컴퓨팅</div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-adv" href="courses.html#c-HBJO2235-32">심층학습(PBL)</a></div><div class="rm-cell"><a class="rm-course k-adv" href="courses.html#c-HBJO2218-41">병렬프로그래밍(PBL)</a></div><div class="rm-cell"><a class="rm-course k-adv" href="courses.html#c-HBJO2231-42">고성능컴퓨팅(PBL)</a></div></div>
+            <div class="rm-row band-adv"><div class="rm-mod">SW프로젝트심화</div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO2175-41">소프트웨어캡스톤디자인Ⅰ</a></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO2196-42">소프트웨어캡스톤디자인Ⅱ</a><a class="rm-course k-adv" href="courses.html#c-HBJW0022-42">소프트웨어특강(PBL)</a></div></div>
+            <div class="rm-row band-adv"><div class="rm-mod">AI비전</div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-adv" href="courses.html#c-HBJO2232-41">컴퓨터비전(PBL)</a><a class="rm-course k-adv" href="courses.html#c-HBJO2238-41">시계열 데이터 분석 및 예측</a></div><div class="rm-cell"><a class="rm-course k-adv" href="courses.html#c-HBJO2207-42">지능형소프트웨어(PBL)</a></div></div>
+            <div class="rm-band band-etc">공통</div>
+            <div class="rm-row band-etc"><div class="rm-mod">학과 공통</div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO2237-11">전공체험(소프트웨어학과)</a></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBJO2237-12">전공체험(소프트웨어학과)</a></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"></div><div class="rm-cell"><a class="rm-course k-sel" href="courses.html#c-HBCD0005-32">취업과창업(공과대학)</a></div><div class="rm-cell"></div><div class="rm-cell"></div></div>
+          </div>
+        </div>
+        <p class="cdr-note">※ 과목을 누르면 전공교과목 페이지의 교과목 해설로 이동합니다. 모듈 구분은 SM-CDR 교육과정을 따릅니다.</p>
+
+        <section class="sub-sec rm-tracks-sec">
+          <h2 class="sub-sec-title">SM-CDR별 이수 모듈</h2>
+          <ul class="rm-tracks">
+          <li class="rm-track">
+            <a href="cdr-HBE18365.html"><span class="cdr-no">CDR 01</span><strong>네트워크/사물인터넷(loT) 소프트웨어 전문가</strong></a>
+            <ul><li class="m-basic">SW기초프로그래밍1</li><li class="m-basic">SW기초프로그래밍2</li><li class="m-basic">SW웹개발기초</li><li class="m-basic">SW프로젝트기초</li><li class="m-basic">임베디드프로그래밍</li><li class="m-basic">컴퓨터과학기초1</li><li class="m-basic">컴퓨터과학기초2</li><li class="m-adv">SW데이터심화</li><li class="m-adv">SW프로젝트심화</li><li class="m-adv">컴퓨터과학심화</li></ul>
+          </li>
+          <li class="rm-track">
+            <a href="cdr-HBE18366.html"><span class="cdr-no">CDR 02</span><strong>블록체인,정보보호 및 보안 전문가</strong></a>
+            <ul><li class="m-basic">SW기초프로그래밍1</li><li class="m-basic">SW기초프로그래밍2</li><li class="m-basic">SW영상처리</li><li class="m-basic">SW인공지능기초</li><li class="m-basic">SW프로젝트기초</li><li class="m-basic">컴퓨터과학기초1</li><li class="m-basic">컴퓨터과학기초2</li><li class="m-adv">SW데이터심화</li><li class="m-adv">SW프로젝트심화</li><li class="m-adv">고성능컴퓨팅</li></ul>
+          </li>
+          <li class="rm-track">
+            <a href="cdr-HBE18367.html"><span class="cdr-no">CDR 03</span><strong>빅데이터 소프트웨어 전문가</strong></a>
+            <ul><li class="m-basic">SW기초프로그래밍1</li><li class="m-basic">SW기초프로그래밍2</li><li class="m-basic">SW인공지능기초</li><li class="m-basic">SW프로젝트기초</li><li class="m-basic">컴퓨터과학기초1</li><li class="m-basic">컴퓨터과학기초2</li><li class="m-adv">SW데이터심화</li><li class="m-adv">SW프로젝트심화</li><li class="m-adv">컴퓨터과학심화</li></ul>
+          </li>
+          <li class="rm-track">
+            <a href="cdr-HBE18368.html"><span class="cdr-no">CDR 04</span><strong>임베디드소프트웨어 전문가</strong></a>
+            <ul><li class="m-basic">SW기초프로그래밍1</li><li class="m-basic">SW기초프로그래밍2</li><li class="m-basic">SW프로젝트기초</li><li class="m-basic">임베디드프로그래밍</li><li class="m-basic">컴퓨터과학기초1</li><li class="m-basic">컴퓨터과학기초2</li><li class="m-adv">AI비전</li><li class="m-adv">SW프로젝트심화</li><li class="m-adv">고성능컴퓨팅</li><li class="m-adv">컴퓨터과학심화</li></ul>
+          </li>
+          <li class="rm-track">
+            <a href="cdr-HBE18369.html"><span class="cdr-no">CDR 05</span><strong>데이터베이스 전문가</strong></a>
+            <ul><li class="m-basic">SW기초프로그래밍1</li><li class="m-basic">SW기초프로그래밍2</li><li class="m-basic">SW프로젝트기초</li><li class="m-basic">컴퓨터과학기초1</li><li class="m-basic">컴퓨터과학기초2</li><li class="m-adv">SW데이터심화</li><li class="m-adv">SW프로젝트심화</li><li class="m-adv">컴퓨터과학심화</li></ul>
+          </li>
+          <li class="rm-track">
+            <a href="cdr-HBE18637.html"><span class="cdr-no">CDR 06</span><strong>빅데이터 및 인공지능 소프트웨어 전문가</strong></a>
+            <ul><li class="m-basic">SW기초프로그래밍1</li><li class="m-basic">SW기초프로그래밍2</li><li class="m-basic">SW영상처리</li><li class="m-basic">SW인공지능기초</li><li class="m-basic">SW프로젝트기초</li><li class="m-basic">컴퓨터과학기초1</li><li class="m-basic">컴퓨터과학기초2</li><li class="m-adv">AI비전</li><li class="m-adv">SW프로젝트심화</li><li class="m-adv">고성능컴퓨팅</li><li class="m-adv">컴퓨터과학심화</li></ul>
+          </li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- 푸터: 지금 사이트의 푸터 내용 그대로 -->
+  <footer class="footer">
+    <div class="inner">
+      <ul class="footer-family">
+        <li><a href="https://software.smu.ac.kr/ko/index.do" target="_blank" rel="noopener">상명대학교</a></li>
+        <li><a href="http://admission.smu.ac.kr/" target="_blank" rel="noopener">입학안내</a></li>
+        <li><a href="https://portal.smu.ac.kr/exsignon/sso/sso_index.jsp" target="_blank" rel="noopener">샘물포털시스템</a></li>
+        <li><a href="http://libnt.smuc.ac.kr/" target="_blank" rel="noopener">학술정보관</a></li>
+        <li><a href="http://peerorum.smu.ac.kr/ko/" target="_blank" rel="noopener">피어오름</a></li>
+      </ul>
+      <address>
+        <ul class="footer-law">
+          <li><a href="https://software.smu.ac.kr/board/policy/privacy.do" target="_blank" rel="noopener">개인정보처리방침</a></li>
+          <li><a href="https://software.smu.ac.kr/board/policy/cctv.do" target="_blank" rel="noopener">영상정보처리기기 운영관리방침</a></li>
+          <li><a href="https://software.smu.ac.kr/board/policy/email.do" target="_blank" rel="noopener">이메일주소무단수집거부</a></li>
+        </ul>
+        <p>홈페이지콘텐츠담당자 : 소프트웨어학과 TEL: 000-0000-0000&nbsp; FAX: 000-0000-0000</p>
+        <p>(우 31066) 충남 천안시 동남구 상명대길 31 상명대학교 공과대학교학팀 (한누리관 309호)</p>
+        <p class="copyright">COPYRIGHT BY SANGMYUNG UNIVERSITY. ALL RIGHTS RESERVED.</p>
+      </address>
+    </div>
+  </footer>
+
+</body>
+</html>

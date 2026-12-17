@@ -1,0 +1,33 @@
+/* English pages only: small additions on top of ../css/style.css (the shared stylesheet is not changed) */
+
+/* Note about Korean content, romanized names, etc. */
+.en-note {
+  margin: 0 0 24px;
+  padding: 12px 16px;
+  border-left: 3px solid var(--point);
+  background: var(--top-bar);
+  color: #555;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.en-note > span[lang="ko"] {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 1px 8px;
+  border-radius: 10px;
+  background: var(--point);
+  color: #fff;
+  font-size: 12px;
+}
+.en-note-main { margin: 24px 0 0; }
+
+/* English text is longer than Korean: let words break instead of overflowing */
+.en .course-en[lang="ko"] { color: #888; }
+
+/* Main page notice tags are English words, wider than the 2-letter Korean tags */
+.en .notice-cols .notice-list a { grid-template-columns: 92px 1fr 92px; }
+.en .notice-cols .tag { font-size: 12px; }
+
+/* Fact lists: English labels ("Department", "General Education") need a wider label column */
+.en .lab-facts div { grid-template-columns: 130px 1fr; column-gap: 12px; }
+.en .cdr-etc div { grid-template-columns: 170px 1fr; }
