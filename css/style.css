@@ -93,14 +93,14 @@ address { font-style: normal; }
 .gnb-list > li:hover > a,
 .gnb-list > li:focus-within > a { color: var(--accent); }
 
-/* 하위 메뉴 (글자 16px, 줄 높이 40px, 열마다 위아래 끝까지 이어지는 세로선) */
+/* 하위 메뉴 (글자 16px, 줄 높이 48px, 열마다 위아래 끝까지 이어지는 세로선) */
 .sub {
   display: none;
   position: absolute;
   top: 90px;
   left: 0;
   width: 100%;
-  height: 262px; /* 판 높이와 같게 → 세로선이 판 끝까지 이어짐 */
+  height: 240px; /* 판 높이와 같게 → 세로선이 판 끝까지 이어짐 */
   padding-top: 22px;
   border-left: 1px solid rgba(255, 255, 255, .22);
   z-index: 2;
@@ -110,7 +110,7 @@ address { font-style: normal; }
   display: block;
   font-size: 16px;
   font-weight: 400;
-  line-height: 40px;
+  line-height: 48px;
   white-space: nowrap;
   letter-spacing: -.01em;
   color: rgba(255, 255, 255, .85);
@@ -125,7 +125,7 @@ address { font-style: normal; }
   left: 0;
   right: 0;
   top: 90px;
-  height: 262px; /* 가장 긴 열(5개 × 40px) + 위아래 여백 */
+  height: 240px; /* 가장 긴 열(4개 × 48px) + 위아래 여백 */
   background: rgba(0, 18, 76, .92);
   border-top: 1px solid rgba(255, 255, 255, .15);
 }
@@ -854,7 +854,7 @@ a.rm-course:hover, a.rm-course:focus-visible { transform: translateY(-2px); box-
 .grad-btn-sub:hover, .grad-btn-sub:focus-visible { background: #eef2fb; }
 .grad-ask { margin-top: 18px; font-size: 15px !important; color: #777 !important; }
 .grad-ask a { color: var(--point); }
-.grad-photos { grid-template-columns: repeat(4, 1fr); border-top: 0; padding-top: 0; gap: 26px 20px; }
+.grad-photos { grid-template-columns: repeat(3, 1fr); border-top: 0; padding-top: 0; gap: 26px 24px; }
 .grad-photos .photo-card strong { font-size: 15px; }
 .grad-notices a { grid-template-columns: 1fr 100px; border-bottom: 1px solid #eee; padding: 0 6px; }
 .grad-notices .date { text-align: right; font-size: 14px; color: #888; }
